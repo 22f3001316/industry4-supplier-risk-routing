@@ -30,7 +30,7 @@ Static quarterly vendor scorecards miss order-level disruptions. Because unflagg
 
 ## Team & Attribution
 Team Vector5: Harsh Kumar, Prajakta Chinavalkar, Tanmay Malhotra, Jatin Chakrabarty, and Niraj Kumar.  
-My contributions: *[Add your specific ownership—e.g., leakage-safe feature/split engineering, statistical testing, threshold calibration, and repository packaging.]*
+My contributions:  leakage-safe feature/split engineering, statistical testing, threshold calibration, and repository packaging.
 
 ## Quickstart
 ```bash
